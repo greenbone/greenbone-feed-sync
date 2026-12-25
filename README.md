@@ -725,7 +725,7 @@ This project is maintained by [Greenbone AG][Greenbone Networks]
 ## Contributing
 
 Your contributions are highly appreciated. Please
-[create a pull request](https://github.com/greenbone/greeenbon-feed-sync/pulls)
+[create a pull request](https://github.com/greenbone/greenbone-feed-sync/pulls)
 on GitHub. Bigger changes need to be discussed with the development team via the
 [issues section at GitHub](https://github.com/greenbone/greenbone-feed-sync/issues)
 first.

@@ -141,7 +141,7 @@ class FlockTestCase(unittest.IsolatedAsyncioTestCase):
             with self.assertRaisesRegex(
                 FileLockingError,
                 f"{lock_file.absolute()} is locked. Another process related "
-                "to the feed update may already running.",
+                "to the feed update may already be running.",
             ):
                 async with flock_wait(
                     lock_file,

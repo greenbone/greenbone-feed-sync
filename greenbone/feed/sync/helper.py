@@ -86,7 +86,7 @@ async def flock_wait(
                     if wait_interval is None:
                         raise FileLockingError(
                             f"{path.absolute()} is locked. Another process "
-                            "related to the feed update may already running."
+                            "related to the feed update may already be running."
                         ) from None
 
                     if console:
