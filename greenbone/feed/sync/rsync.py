@@ -47,11 +47,11 @@ class Rsync:
 
     Args:
         verbose: Enable verbose output
-        private_subdir: A private directory to exclude from from the sync
-        compression_level: Set an compression level explicitly.
+        private_subdir: A private directory to exclude from the sync
+        compression_level: Set a compression level explicitly.
             Default is 9 (highest).
         timeout: Set a specific timeout in seconds. Default timeout of rsync is
-            used of not set explicitly. 0 for no timeout.
+            used if not set explicitly. 0 for no timeout.
         ssh_key: SSH key for using ssh as rsync transport protocol.
         exclude: An iterable of directories to exclude from the sync.
         change_permissions: Set and normalize permissions of the feed tree via
